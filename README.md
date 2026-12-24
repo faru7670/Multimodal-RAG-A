@@ -3,6 +3,7 @@
 A notebook-based AI assistant that searches uploaded documents and datasets, retrieves relevant evidence, and generates grounded answers through a local Flask web interface.
 
 > **Project status:** Development prototype. Document retrieval and selected tabular calculations are implemented. Image, audio and video support, automatic evaluation, and general-purpose numerical query routing may require further development.
+![Uploading faru7670-Multimodal-RAG-A-diagram (1).png…]()
 
 ## Highlights
 
