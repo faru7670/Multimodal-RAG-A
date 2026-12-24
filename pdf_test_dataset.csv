@@ -1,0 +1,5 @@
+question,reference,dataset,file_type,reference_page
+How many X-ray images are in the ChestX-ray8 dataset?,"108,948",CHESTXRAY,pdf,1
+How many unique patients are in the ChestX-ray8 dataset?,"32,717",CHESTXRAY,pdf,1
+How many disease labels does ChestX-ray8 contain?,8,CHESTXRAY,pdf,1
+How were the disease image labels obtained?,Text-mined from radiological reports using natural language processing,CHESTXRAY,pdf,1
